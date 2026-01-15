@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Real Estate</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+  <div class="logo">Real<span>Estate</span></div>
+<nav>
+  <a href="#home">Home</a>
+  <a href="#cities">Cities</a>
+  <a href="#services">Services</a>
+  <a href="#contact">Contact</a>
+</nav>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="home">
+  <div class="hero-content">
+    <h1>Explore India’s Developed Cities</h1>
+    <p>Discover city-specific homes, architecture & pricing</p>
+  </div>
+</section>
+
+<!-- City Showcase -->
+<section class="city-showcase" id="cities">
+  <h2 class="section-title">Developed Cities & Property Types</h2>
+  <p class="section-subtitle">
+    A visual showcase of modern Indian cities and their housing styles
+  </p>
+
+  <!-- JS injects city cards here -->
+  <div class="city-grid" id="cityGrid"></div>
+</section>
+
+<!-- Services -->
+<section class="services" id="services">
+  <h2 class="section-title">Why Choose SmartRealty</h2>
+  <p class="section-subtitle">
+    Trusted real estate solutions designed for modern home buyers
+  </p>
+
+  <div class="service-grid">
+    <div class="service-card">
+      <div class="service-icon">🏡</div>
+      <h3>Verified Properties</h3>
+      <p>
+        All listings are legally verified and inspected to ensure complete
+        transparency and trust.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">📑</div>
+      <h3>Legal Assistance</h3>
+      <p>
+        Expert legal support for documentation, registration, and compliance
+        throughout the buying process.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">💼</div>
+      <h3>Property Management</h3>
+      <p>
+        Hassle-free property maintenance, rentals, and management services
+        under one platform.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🤝</div>
+      <h3>Dedicated Support</h3>
+      <p>
+        Personalized assistance from our experts at every stage of your
+        property journey.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="contact-form-section" id="contact">
+  <div class="contact-form-container">
+
+    <h2>Get in Touch</h2>
+    <p class="form-subtitle">
+      Have questions or looking for your dream home? Send us a message.
+    </p>
+
+    <div class="contact-form">
+      <div class="form-group">
+        <label>Your Name</label>
+        <input type="text" id="userName" placeholder="Enter your name..." required>
+      </div>
+
+      <div class="form-group">
+        <label>Your Email</label>
+        <input type="email" id="userEmail" placeholder="Enter your email..." required>
+      </div>
+
+      <div class="form-group">
+        <label>Your Message</label>
+        <textarea id="userMessage" rows="4" placeholder="Write your message here..." required></textarea>
+      </div>
+
+      <button class="send-btn" onclick="sendMail()">Send</button>
+
+      <div class="success-message" id="successMsg">
+        ✅ Message Sent Successfully!
+      </div>
+
+      <div class="error-message" id="errorMsg">
+        ❌ Failed to Send Message. Try again.
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>© 2026 Smart Real Estate | Academic Project</p>
+</footer>
+
+<!-- Main JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
